@@ -22,9 +22,7 @@ This app fetches real-time movie data such as **title, poster, release year, and
 
 ---
 
-## 📦 Installation & Setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/salmankhna8822/movies-search-app.git
+Live Demo
+https://movies-search-app-pink.vercel.app/
 
 
