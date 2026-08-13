@@ -1,4 +1,4 @@
-const API_KEY = "your api key"
+const API_KEY = "C39ce6e8"
 
 const movieInput = document.getElementById("movieInput");
 const searchBtn = document.getElementById("searchBtn");
